@@ -1,4 +1,5 @@
 Welcome to the Cover-the-Password wiki!
+~~~
 #include<stdio.h>
 #include<stdlib.h>
 #include<conio.h>
@@ -38,3 +39,4 @@ puts(passwords);
 system("pause");
 return 0;
 } 
+~~~
